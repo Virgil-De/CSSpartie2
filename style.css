@@ -1,4 +1,20 @@
 body{
-    background-color: green;
+    background-color: rgb(243, 141, 83);
+    display: grid; 
+    grid-template-rows: auto fr auto fr  auto fr;
+    border: solid;
+}
+
+header{
+    background-color: rgb(177, 100, 1);
+}
+
+main{
+    background-color: rgb(179, 52, 14);
+}
+
+footer{
+    background-color:rgb(218, 125, 3);
+    position:bottom;
 }
 /* test lien css */
