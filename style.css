@@ -6,9 +6,24 @@
     border: solid;
 }
 
-header{
+header, a{
     background-color: rgb(177, 100, 1);
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    color: aliceblue;
 }
+
+
+h1, nav{
+    display:inline-block;
+}
+
+.top{
+    align-self: center;
+    justify-content: center;
+    
+}
+
 
 main{
     background-color: rgb(179, 52, 14);
