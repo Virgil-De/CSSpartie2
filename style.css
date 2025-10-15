@@ -1,7 +1,8 @@
-body{
+.container{
     background-color: rgb(243, 141, 83);
     display: grid; 
-    grid-template-rows: auto fr auto fr  auto fr;
+    grid-template-rows: auto 1fr 1fr;
+    min-height: 100%;
     border: solid;
 }
 
@@ -15,6 +16,5 @@ main{
 
 footer{
     background-color:rgb(218, 125, 3);
-    position:bottom;
 }
 /* test lien css */

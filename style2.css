@@ -1,0 +1,66 @@
+body {
+    text-align: center;
+    background-color: #fafafa;
+    margin: 40px;
+}
+
+.container {
+    border: 3px solid #444;
+    padding: 10px;
+    width: 80%;
+    margin: auto auto;
+    
+    /* Étape 1 : activer le mode grille */
+    display: grid;
+    
+    /* Étape 2 : définir 3 colonnes de taille égale */
+    grid-template-columns: 2fr 1fr 1fr;
+
+    /* Étape 3 : espacement entre lignes et colonnes */
+    gap: 15px; 
+
+    /* Étape 4 : aligner le contenu à l’intérieur de chaque cellule */
+    justify-items: center; /* Aligne le contenu horizontalement */
+    align-items: center;   /* Aligne le contenu verticalement */
+
+    /* Étape 5 : aligner la grille entière dans le conteneur parent */
+    justify-content: center; /* Centre la grille dans le corps de page */
+
+    /* Étape 6 : définir les lignes */
+    grid-template-rows: auto;
+    /* 2 lignes automatiques (la hauteur dépend du contenu) */
+}
+
+/* Test grid-column */
+/* h1 {
+    grid-column: span 2;
+} */
+
+.item {
+    /* Test display */
+    display: grid;
+    display: inline-block;
+
+    background-color: #cce5ff;
+    border: 2px solid #007bff;
+    padding: 30px;
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #222;
+    border-radius: 8px;
+    
+    /* Permet de visualiser les cases */
+    transition: transform 0.5s, background-color 0.5s;
+}
+
+/* Effet au survol pour visualiser l'interactivité */
+.item:hover {
+    background-color: #99ccff;
+    transform: scale(1.05);
+}
+
+
+/* 
+    https://cssgridgenerator.io/
+    https://grid.layoutit.com/
+*/
